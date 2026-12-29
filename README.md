@@ -180,7 +180,7 @@ Accept KAS payments with near-zero fees and instant confirmations. [Live demo](h
 [![Email](https://img.shields.io/badge/Email-hudapugar%40gmail.com-FF004D?style=flat-square&logo=gmail&logoColor=white)](mailto:hudapugar@gmail.com)
 [![X](https://img.shields.io/badge/X-%40BangDropID-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/BangDropID)
 [![GitHub](https://img.shields.io/badge/GitHub-PugarHuda-1D2B53?style=flat-square&logo=github&logoColor=white)](https://github.com/PugarHuda)
-![Players joined](https://komarev.com/ghpvc/?username=PugarHuda&label=PLAYERS%20JOINED&color=ff004d&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=PugarHuda&label=PROFILE%20VIEWS&color=ff004d&style=flat-square)
 
 ---
 
